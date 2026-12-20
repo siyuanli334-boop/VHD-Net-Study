@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data / caches (EchoNext restricted data must never be committed)
+data/
+dataset/
+datasets/
+cache/
+fold_cache/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.csv
+*.parquet
+
+# Model weights / checkpoints
+checkpoints/
+runs/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Logs / outputs
+logs/
+outputs/
+*.log
+tensorboard/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
